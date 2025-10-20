@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #7f7f7fd0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  width: 900px;
+  background: linear-gradient(to bottom right, #f6f5ef, #fdecb3);
+  border-radius: 16px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+.form-box {
+  display: flex;
+  width: 100%;
+}
+
+.form-content {
+  flex: 1;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h2 {
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #777;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 11px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 20px 10px 15px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+  background: #fff;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field .eye-icon {
+  position: absolute;
+  right: 18px;
+  top: 35%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 14px;
+  color: #777;
+}
+
+button {
+  background: #f6c649;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 0;
+  color: #000;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #f4b900;
+}
+
+.login-text {
+  font-size: 12px;
+  color: #777;
+  margin-top: 20px;
+}
+
+.login-text a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+
+.image-side {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0 16px 16px 0;
+}
+
+.image-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 11px;
+  color: #333;
+  width: 140px;
+}
+
+.overlay-text .highlight {
+  background: #f6c649;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
